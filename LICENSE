@@ -1,0 +1,21 @@
+Dual Licensing Notice
+=====================
+
+1. Structured Dataset, Audit Annotations & Documentation (CC BY 4.0)
+   Files: data/takashima-ekidan-audit-v3.csv,
+          data/takashima-ekidan-audit-v3-summary.json,
+          README.md, DATA_DICTIONARY.md
+
+   Licensed under the Creative Commons Attribution 4.0 International License
+   (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+   Copyright (c) 2026 THE VIBE / VibeIChing (https://www.vibeiching.church/)
+
+   You are free to share and adapt this dataset for any purpose, including
+   research and publication, provided you give appropriate credit to
+   "THE VIBE / VibeIChing (vibeiching.church)" with a link to this repository
+   or the canonical report article, and indicate if changes were made.
+
+2. Underlying Historical Source Text (Public Domain)
+   Any references to the 1901 Wang Zhiben Chinese edition of
+   Zengbu Takashima Ekidan (《增補高島易斷》) derive from a public-domain work.

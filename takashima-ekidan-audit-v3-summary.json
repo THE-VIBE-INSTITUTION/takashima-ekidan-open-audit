@@ -1,0 +1,396 @@
+{
+  "total": 504,
+  "avgChars": 219,
+  "medianChars": 178,
+  "yaoDensity": {
+    "0": 3,
+    "1": 276,
+    "2": 89,
+    "3": 14,
+    "4+": 2
+  },
+  "totals": {
+    "core_only": {
+      "count": 320,
+      "pct": "63.49%"
+    },
+    "strict_pure": {
+      "count": 284,
+      "pct": "56.35%"
+    },
+    "uses_yao_wei": {
+      "count": 99,
+      "pct": "19.64%"
+    },
+    "uses_ying_yao": {
+      "count": 78,
+      "pct": "15.48%"
+    },
+    "uses_bian_gua": {
+      "count": 41,
+      "pct": "8.13%"
+    },
+    "uses_time_axis": {
+      "count": 54,
+      "pct": "10.71%"
+    },
+    "uses_hu_gua": {
+      "count": 11,
+      "pct": "2.18%"
+    },
+    "uses_gui_hun": {
+      "count": 10,
+      "pct": "1.98%"
+    },
+    "uses_chai_zi": {
+      "count": 4,
+      "pct": "0.79%"
+    },
+    "uses_fan_gua": {
+      "count": 7,
+      "pct": "1.39%"
+    },
+    "uses_pang_tong": {
+      "count": 1,
+      "pct": "0.20%"
+    },
+    "uses_xu_gua": {
+      "count": 2,
+      "pct": "0.40%"
+    },
+    "shiyi_any": {
+      "count": 117,
+      "pct": "23.21%"
+    },
+    "shiyi_tuan": {
+      "count": 28,
+      "pct": "5.56%"
+    },
+    "shiyi_daxiang": {
+      "count": 10,
+      "pct": "1.98%"
+    },
+    "shiyi_xiang": {
+      "count": 80,
+      "pct": "15.87%"
+    },
+    "shiyi_xici": {
+      "count": 5,
+      "pct": "0.99%"
+    },
+    "shiyi_shuogua": {
+      "count": 3,
+      "pct": "0.60%"
+    },
+    "shiyi_wenyan": {
+      "count": 1,
+      "pct": "0.20%"
+    },
+    "shiyi_zagua": {
+      "count": 1,
+      "pct": "0.20%"
+    },
+    "uses_bagua_wuxing_dir": {
+      "count": 42,
+      "pct": "8.33%"
+    },
+    "sub_wuxing": {
+      "count": 21,
+      "pct": "4.17%"
+    },
+    "sub_direction": {
+      "count": 17,
+      "pct": "3.37%"
+    },
+    "sub_number": {
+      "count": 5,
+      "pct": "0.99%"
+    },
+    "sub_yaochen": {
+      "count": 4,
+      "pct": "0.79%"
+    },
+    "uses_inner_outer_role": {
+      "count": 13,
+      "pct": "2.58%"
+    },
+    "uses_other_yao_text": {
+      "count": 38,
+      "pct": "7.54%"
+    },
+    "other_yao_no_time": {
+      "count": 20,
+      "pct": "3.97%"
+    },
+    "uses_face_reading": {
+      "count": 3,
+      "pct": "0.60%"
+    },
+    "uses_gua_bian": {
+      "count": 0,
+      "pct": "0.00%"
+    },
+    "outcome_recorded": {
+      "count": 138,
+      "pct": "27.38%"
+    },
+    "miss_or_ignored": {
+      "count": 24,
+      "pct": "4.76%"
+    },
+    "yao_wei_or_ying": {
+      "count": 153,
+      "pct": "30.36%"
+    },
+    "hu_fan_pang": {
+      "count": 18,
+      "pct": "3.57%"
+    }
+  },
+  "byTopic": {
+    "state_war_diplo": {
+      "n": 169,
+      "avgChars": 281,
+      "core_only": "58.58%",
+      "strict_pure": "51.48%",
+      "yao_wei_or_ying": "36.09%",
+      "bian_gua": "10.65%",
+      "time_axis": "10.65%",
+      "shiyi_any": "26.63%",
+      "wuxing_dir": "10.06%",
+      "inner_outer": "7.10%",
+      "other_yao": "8.88%",
+      "hu_fan_pang": "10 (5.92%)"
+    },
+    "business_finance": {
+      "n": 122,
+      "avgChars": 178,
+      "core_only": "70.49%",
+      "strict_pure": "61.48%",
+      "yao_wei_or_ying": "22.95%",
+      "bian_gua": "5.74%",
+      "time_axis": "11.48%",
+      "shiyi_any": "13.93%",
+      "wuxing_dir": "8.20%",
+      "inner_outer": "0.00%",
+      "other_yao": "5.74%",
+      "hu_fan_pang": "2 (1.64%)"
+    },
+    "personal_career_fortune": {
+      "n": 119,
+      "avgChars": 180,
+      "core_only": "60.50%",
+      "strict_pure": "57.14%",
+      "yao_wei_or_ying": "36.97%",
+      "bian_gua": "5.04%",
+      "time_axis": "10.08%",
+      "shiyi_any": "24.37%",
+      "wuxing_dir": "3.36%",
+      "inner_outer": "0.00%",
+      "other_yao": "7.56%",
+      "hu_fan_pang": "0 (0.00%)"
+    },
+    "health_life_death": {
+      "n": 34,
+      "avgChars": 197,
+      "core_only": "76.47%",
+      "strict_pure": "55.88%",
+      "yao_wei_or_ying": "8.82%",
+      "bian_gua": "11.76%",
+      "time_axis": "17.65%",
+      "shiyi_any": "20.59%",
+      "wuxing_dir": "14.71%",
+      "inner_outer": "0.00%",
+      "other_yao": "8.82%",
+      "hu_fan_pang": "1 (2.94%)"
+    },
+    "dispute_crime_lost": {
+      "n": 23,
+      "avgChars": 205,
+      "core_only": "73.91%",
+      "strict_pure": "69.57%",
+      "yao_wei_or_ying": "13.04%",
+      "bian_gua": "8.70%",
+      "time_axis": "4.35%",
+      "shiyi_any": "26.09%",
+      "wuxing_dir": "8.70%",
+      "inner_outer": "4.35%",
+      "other_yao": "13.04%",
+      "hu_fan_pang": "4 (17.39%)"
+    },
+    "weather_marriage_misc": {
+      "n": 37,
+      "avgChars": 223,
+      "core_only": "54.05%",
+      "strict_pure": "51.35%",
+      "yao_wei_or_ying": "37.84%",
+      "bian_gua": "10.81%",
+      "time_axis": "8.11%",
+      "shiyi_any": "35.14%",
+      "wuxing_dir": "10.81%",
+      "inner_outer": "0.00%",
+      "other_yao": "2.70%",
+      "hu_fan_pang": "1 (2.70%)"
+    }
+  },
+  "byYaoPos": {
+    "line_1": {
+      "n": 73,
+      "avgChars": 220,
+      "core_only": "68.49%",
+      "strict_pure": "60.27%",
+      "yao_wei_or_ying": "28.77%",
+      "bian_gua": "9.59%",
+      "time_axis": "17.81%",
+      "shiyi_any": "24.66%",
+      "wuxing_dir": "8.22%",
+      "inner_outer": "4.11%",
+      "other_yao": "10.96%",
+      "hu_fan_pang": "1 (1.37%)"
+    },
+    "line_2": {
+      "n": 94,
+      "avgChars": 243,
+      "core_only": "58.51%",
+      "strict_pure": "52.13%",
+      "yao_wei_or_ying": "35.11%",
+      "bian_gua": "8.51%",
+      "time_axis": "10.64%",
+      "shiyi_any": "24.47%",
+      "wuxing_dir": "11.70%",
+      "inner_outer": "2.13%",
+      "other_yao": "9.57%",
+      "hu_fan_pang": "3 (3.19%)"
+    },
+    "line_3": {
+      "n": 88,
+      "avgChars": 225,
+      "core_only": "55.68%",
+      "strict_pure": "50.00%",
+      "yao_wei_or_ying": "37.50%",
+      "bian_gua": "10.23%",
+      "time_axis": "11.36%",
+      "shiyi_any": "29.55%",
+      "wuxing_dir": "6.82%",
+      "inner_outer": "3.41%",
+      "other_yao": "7.95%",
+      "hu_fan_pang": "4 (4.55%)"
+    },
+    "line_4": {
+      "n": 78,
+      "avgChars": 182,
+      "core_only": "65.38%",
+      "strict_pure": "57.69%",
+      "yao_wei_or_ying": "29.49%",
+      "bian_gua": "8.97%",
+      "time_axis": "11.54%",
+      "shiyi_any": "19.23%",
+      "wuxing_dir": "10.26%",
+      "inner_outer": "1.28%",
+      "other_yao": "7.69%",
+      "hu_fan_pang": "1 (1.28%)"
+    },
+    "line_5": {
+      "n": 88,
+      "avgChars": 213,
+      "core_only": "57.95%",
+      "strict_pure": "51.14%",
+      "yao_wei_or_ying": "36.36%",
+      "bian_gua": "2.27%",
+      "time_axis": "10.23%",
+      "shiyi_any": "22.73%",
+      "wuxing_dir": "9.09%",
+      "inner_outer": "3.41%",
+      "other_yao": "7.95%",
+      "hu_fan_pang": "5 (5.68%)"
+    },
+    "line_6": {
+      "n": 83,
+      "avgChars": 225,
+      "core_only": "77.11%",
+      "strict_pure": "68.67%",
+      "yao_wei_or_ying": "13.25%",
+      "bian_gua": "9.64%",
+      "time_axis": "3.61%",
+      "shiyi_any": "18.07%",
+      "wuxing_dir": "3.61%",
+      "inner_outer": "1.20%",
+      "other_yao": "1.20%",
+      "hu_fan_pang": "4 (4.82%)"
+    }
+  },
+  "byEra": {
+    "M01-19": {
+      "n": 79,
+      "avgChars": 281,
+      "core_only": "58.23%",
+      "strict_pure": "46.84%",
+      "yao_wei_or_ying": "34.18%",
+      "bian_gua": "17.72%",
+      "time_axis": "12.66%",
+      "shiyi_any": "29.11%",
+      "wuxing_dir": "15.19%",
+      "inner_outer": "3.80%",
+      "other_yao": "18.99%",
+      "hu_fan_pang": "6 (7.59%)"
+    },
+    "M20-32+": {
+      "n": 173,
+      "avgChars": 245,
+      "core_only": "61.85%",
+      "strict_pure": "53.76%",
+      "yao_wei_or_ying": "31.79%",
+      "bian_gua": "8.67%",
+      "time_axis": "13.29%",
+      "shiyi_any": "27.75%",
+      "wuxing_dir": "9.83%",
+      "inner_outer": "4.62%",
+      "other_yao": "3.47%",
+      "hu_fan_pang": "8 (4.62%)"
+    },
+    "unknown": {
+      "n": 252,
+      "avgChars": 182,
+      "core_only": "66.27%",
+      "strict_pure": "61.11%",
+      "yao_wei_or_ying": "28.17%",
+      "bian_gua": "4.76%",
+      "time_axis": "8.33%",
+      "shiyi_any": "18.25%",
+      "wuxing_dir": "5.16%",
+      "inner_outer": "0.79%",
+      "other_yao": "6.75%",
+      "hu_fan_pang": "4 (1.59%)"
+    }
+  },
+  "stateVsNonState": {
+    "state_war_diplo": {
+      "n": 169,
+      "avgChars": 281,
+      "core_only": "58.58%",
+      "strict_pure": "51.48%",
+      "yao_wei_or_ying": "36.09%",
+      "bian_gua": "10.65%",
+      "time_axis": "10.65%",
+      "shiyi_any": "26.63%",
+      "wuxing_dir": "10.06%",
+      "inner_outer": "7.10%",
+      "other_yao": "8.88%",
+      "hu_fan_pang": "10 (5.92%)"
+    },
+    "non_state": {
+      "n": 335,
+      "avgChars": 187,
+      "core_only": "65.97%",
+      "strict_pure": "58.81%",
+      "yao_wei_or_ying": "27.46%",
+      "bian_gua": "6.87%",
+      "time_axis": "10.75%",
+      "shiyi_any": "21.49%",
+      "wuxing_dir": "7.46%",
+      "inner_outer": "0.30%",
+      "other_yao": "6.87%",
+      "hu_fan_pang": "8 (2.39%)"
+    }
+  }
+}
