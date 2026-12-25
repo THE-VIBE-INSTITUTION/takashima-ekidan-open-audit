@@ -3,7 +3,7 @@
 Open, structured methodology audit of **504 real-world divination cases** (`斷曰` layer) from the **1901 Wang Zhiben Chinese edition of *Zengbu Takashima Ekidan* (《增補高島易斷》)**, curated and audited by **THE VIBE / VibeIChing 萬波易** ([vibeiching.church](https://www.vibeiching.church/)).
 
 > **Full Investigation Report (Chinese):**  
-> `https://www.vibeiching.church/zh-hans/YOUR-ARTICLE-SLUG` *(replace after publishing)*  
+> https://www.vibeiching.church/series/takashima-ekidan-audit  
 > **Live Static Mirrors (UTF-8):**  
 > - CSV (row-level, 504 rows × 42 cols): `https://www.vibeiching.church/data/takashima-ekidan-audit-v3.csv`  
 > - Summary JSON: `https://www.vibeiching.church/data/takashima-ekidan-audit-v3-summary.json`
